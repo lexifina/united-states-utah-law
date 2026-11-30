@@ -1,0 +1,3 @@
+# Article XIII, Section 1: Fiscal year.
+
+The Legislature shall by statute establish the fiscal year of the State.
