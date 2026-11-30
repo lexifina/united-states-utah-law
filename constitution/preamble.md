@@ -1,0 +1,4 @@
+# Preamble
+
+## Article 0, Section 0 Preamble.
+Grateful to Almighty God for life and liberty, we, the people of Utah, in order to secure and perpetuate the principles of free government, do ordain and establish this CONSTITUTION.
