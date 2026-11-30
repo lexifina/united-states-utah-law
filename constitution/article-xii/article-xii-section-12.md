@@ -1,0 +1,3 @@
+# Article XII, Section 12: Common carriers -- No discrimination.
+
+All common carriers shall provide services without discrimination.
