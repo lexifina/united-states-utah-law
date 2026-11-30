@@ -1,0 +1,4 @@
+# Article XI, Section 3: Changing county lines.
+
+Except as provided in Subsection (2), no territory may be stricken from any county unless a majority of the voters living in that county who vote on the proposition, as well as a majority of the voters living in the county to which it is to be annexed who vote on the proposition, shall vote therefor, and then only under such conditions as may be prescribed by general law.
+Counties sharing a common boundary may, through their county legislative bodies, make a minor adjustment, as defined by statute, to the common boundary.
