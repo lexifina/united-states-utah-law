@@ -1,0 +1,4 @@
+# Article I, Section 29: Marriage.
+
+Marriage consists only of the legal union between a man and a woman.
+No other domestic union, however denominated, may be recognized as a marriage or given the same or substantially equivalent legal effect.
