@@ -21,7 +21,7 @@
     }
   },
   "tool": "tools/ut.py",
-  "path": "united-states/utah/statutes",
+  "path": "united-states/utah/acts",
   "coverage": "8,332 dated versions of 36,221 files from 1986-12-31 to 2026-11-30: constitution 208 files; code 28,391 files; session laws 4,037 files, 2014-2026; administrative code 2,332 files; register 772 files, 2000-2026; court rules 481 files",
   "history": "in-force",
   "checked_on": "2026-12-01"
