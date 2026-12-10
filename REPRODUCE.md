@@ -96,8 +96,7 @@ section and version.
 
 ## What AI models did
 
-This repository was built on 28 October 2026 in **Claude Code**, Anthropic's coding tool, by the model **Claude Opus
-5.5** (model id `claude-opus-5-5`), from a goal set by the user at Lexifina: to bring US state law into git, in the same
+This repository was built on 28 October 2026 by an AI model, from a goal set by the user at Lexifina: to bring US state law into git, in the same
 form as the US Code history. The model wrote the build scripts, `tools/ut.py` and these documents, and ran the commands
 above. **No model wrote or edited any legal text, and no model is called when the history is built.** Every word comes
 from the Legislature's archive PDFs and XML; every date from the code itself, the Laws of Utah or the archive dates. The

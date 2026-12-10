@@ -101,4 +101,4 @@ Built by [Lexifina](https://lexifina.com). For corrections, open an issue.
 See [LICENSE.md](LICENSE.md): the Legislature claims no copyright in the code's text; the history, messages, tools and
 documentation are released under CC BY 4.0.
 
-The November 2026 section corrections and reader changes were prepared with OpenAI GPT-6. No model wrote or edited legal text.
+The November 2026 section corrections and reader changes were prepared with an AI model No model wrote or edited legal text.
